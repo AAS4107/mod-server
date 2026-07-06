@@ -1,0 +1,12 @@
+{
+  "name": "44lukler-mod-server",
+  "version": "1.0.0",
+  "description": "Minecraft mod club sync server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
